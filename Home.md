@@ -1,4 +1,6 @@
-Welcome to the distiller-CORE wiki!
+Welcome to the Distiller-CORE library wiki!
+
+Distiller is an open project and every contribution is welcome. To contribute to the project please check the [[Development Guidelines]], but first of all read this page to understand our goals. 
 
 #Our philosophy
 
@@ -8,7 +10,3 @@ Distiller provides a quick way to build applications that process natural langua
 Do not mistake our notion of "quick" because we refer strictly to development time: building an application with Distiller should be a matter of few hours at worst, but do not expect highly optimized code. Optimization is not a priority to us, since the main focus is and always will be ease of use.
 ##Text processing done right
 On the other hand Distiller aims at providing a unified view on the text processing domain. Such view is the result of several years of extensive review of scoentifical literature and research experience of our developers. Everithing accepted in the main branch of the project is backed by solid knowledge, good practices, and often discussion among the core developers. Heck, we are so nerd we put references even in the source code.
-
-#Get Involved
-Distiller is an open project and every contribution is welcome
-To contribute to the project, please follow the [[Development Guidelines]].

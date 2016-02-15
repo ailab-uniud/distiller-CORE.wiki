@@ -8,13 +8,20 @@ Here we provide the instruction for building Distiller from source using the com
 
 We give the steps to install Distiller for Linux Ubuntu. If you use another Debian-based distribution, the instructions above should run seamlessly. 
 
-### 1. Installing Git
+### 1. Downloading the code
 
 We advise you to download the source code using `git`. This way, it will be easier for you to keep your local copy of the software updated.
 
 To install `git`,  run the following command:
 ```bash
 $ sudo apt-get install git
+```
+
+If you don't want toO install git, you can just download the latest source code using `wget`:
+
+```bash
+$ wget https://github.com/ailab-uniud/distiller-CORE/archive/master.zip
+$ unzip master.zip -d distiller-CORE
 ```
 
 ### 2. Installing Java 8

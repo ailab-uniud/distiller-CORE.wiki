@@ -2,7 +2,7 @@
 
 To build Distiller, you will need Java 8 and Maven.
 
-Here we provide the instruction for building Distiller from source using the command line. You can also build Distiller using you favourite IDE. You can easily find the instructions for [Netbeans](https://netbeans.org/kb/docs/ide/git.html), [Eclipse](https://wiki.eclipse.org/EGit/User_Guide), [IntelliJ](https://www.jetbrains.com/idea/help/using-git-integration.html).
+Here we provide the instruction for building Distiller from source using the command line. You can also build Distiller using you favourite IDE. You can easily find the instructions for [Netbeans](https://netbeans.org/kb/docs/ide/git.html), [Eclipse](https://wiki.eclipse.org/EGit/User_Guide), [IntelliJ](https://www.jetbrains.com/idea/help/using-git-integration.html). Please remember that Distiller uses Maven to manage dependencies, so you will have to set up your IDE accordingly.
 
 ## Linux
 

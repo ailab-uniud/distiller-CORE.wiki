@@ -37,7 +37,7 @@ $ sudo apt-get install maven
 
 ### Final step: Download and build Distiller
 
-To download and build Distiller, after you 
+To download and build Distiller, after you completed the previous steps, just run:
 
 ```bash
 $ git clone https://github.com/ailab-uniud/distiller-CORE.git

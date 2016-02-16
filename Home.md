@@ -1,6 +1,17 @@
 Welcome to the Distiller-CORE library wiki!
 
-Distiller is an open project and every contribution is welcome. To contribute to the project please check the [[Development Guidelines]], but first of all read this page to understand our goals. 
+# Getting and building Distiller
+
+If you need a guide on how to download and build the Distiller, please check [[How to build Distiller]]. For experienced users, it should be enough to know that Distiller is a Java 8, Maven-based project, so you can use your favorite IDE to clone this repository and you should be able to build Distiller without any hassle.
+
+# Using Distiller
+
+If you need a guide on how to use Distiller, please check the [[Tutorial]] page.
+
+# Contributions
+Distiller is an open project and every contribution is welcome. 
+
+To contribute to the project please check the [[Development Guidelines]], but first of all read this page to understand our goals. 
 
 #Our philosophy
 

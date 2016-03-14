@@ -12,7 +12,7 @@ To generate the training and test set, run Distiller with the following paramete
 ``
 
 Where
-- `pipeline` is the name of the pipeline you will be using, for example `fastKE.xml`;
+- `pipeline` is the name of the pipeline you will be using, for example `fastKE`;
 - `/output/folder/` is the path where the Distiller will write the train and test set files, for example `C:\Semeval`, or `/home/user/`;
 - `path/to/semeval/dataset` is the path where you have put the gold standard, using the folder structure described above.
 

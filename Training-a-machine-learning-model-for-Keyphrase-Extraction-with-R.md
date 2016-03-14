@@ -9,6 +9,7 @@ To generate the training set data, you should first prepare the dataset folder b
 To generate the training and test set, run Distiller with the following parameters:
 ``
 -v -cp pipeline -o /output/folder/ -d "path/to/semeval/dataset" -t semeval
+``
 
 Where
 - `pipeline` is the name of the pipeline you will be using, for example `fastKE.xml`;

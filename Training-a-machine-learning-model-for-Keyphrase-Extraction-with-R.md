@@ -18,7 +18,7 @@ Where
 
 ## Training the model
 
-The code below illustrates how to train a simple logistic regression model to calculate the odds of a ngram to be an actual keyphrase.
+The R code below illustrates how to train a simple logistic regression model to calculate the odds of a ngram to be an actual keyphrase.
 
 ```R
 # Load the training set

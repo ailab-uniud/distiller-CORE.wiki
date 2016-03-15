@@ -35,7 +35,7 @@ To compile Distiller, you will need the Mavan software, which is used by our sof
 $ sudo apt-get install maven
 ```
 
-### Final step: Download and build Distiller
+### 4. Download and build Distiller
 
 To download and build Distiller, after you completed the previous steps, just run:
 
@@ -53,3 +53,11 @@ If you, for any reason, don't want to/can't install `git`, you can download the 
 $ wget https://github.com/ailab-uniud/distiller-CORE/archive/master.zip
 $ unzip master.zip -d distiller-CORE
 ```
+
+### 5. Additional dependencies: R
+
+For some advanced features, Distiller needs the [R software for statistical computing](http://www.r-project.org). To install R, you just have to type:
+```bash
+$ sudo apt-get install R
+```
+Now you're ready to use Distiller.

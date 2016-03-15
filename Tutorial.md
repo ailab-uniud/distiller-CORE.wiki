@@ -22,6 +22,7 @@ Note: to let Distiller analyze just a file and not an entire folder, you can spe
 ## Pipelines
 
 Other pipelines included in the Distiller and usable via the `-cp` parameter, by now, include:
++ `defaultKE`: machine-learning based keyphrase extraction (requires [R](http://www.r-project.org)).
 + `fastKE`: fast, but imprecise keyphrase extraction.
 + `lemmatizer`: a lemmatizer for the Italian language.
 + `stemmer`: a stemmer for the Italian and English language.
